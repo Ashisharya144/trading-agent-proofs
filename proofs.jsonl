@@ -778,3 +778,15 @@
 # about whether the research was good, the data correct, or the model
 # intelligent. Economic truth still comes from the research.
 {"date":"2026-11-30","published_utc":"2026-11-30T21:05:04Z","decisions_day_sha256":"e38bb91cd22aa8587186d227ec7e8138d1c8522c06bdf1653fa47ee3e0c978b2","journal_day_sha256":"b50dffe781d8c034e4114b6e6e515359a74d238386ee3e02946ae113140e8199","journal_full_sha256":"21729b58042d553ee246c0c1b4bc9cab408c0d9cbf472aeb143db7444a3b6108","meta_state_sha256":"6cea0d666cf52ab129e955c9b48794899bafe4fbd77f054203c1911355ac5c6f","news_day_sha256":"e78f0b9cee96d556a1b463d8aa4307983f99e4188374b3b367608ff75d614f62","learning_constitution_sha256":"dbe7ed6cb75506f40c55d86a864809869a349de3baa992897988ddf393ef7d78","gate_a_criteria_sha256":"33d72fd58c77f199e31cc2b4c5dd08d4511896db485902eecf36152c37a1e8c9","baselines_frozen_sha256":"4ecf8e98e94ac1b8f678263c89768327a0ec4f913ed120024416a0976d1e0d3b","registry_head":"117:d7f42edca12db09c92df4ed5951f6b7812fe5e40b5eba031cd899af09eff1141","experiment_ledger_head":"676:909346e0a74ed9a4ea18f8a0dd3ccff2330152017af6e6706c45173e5dc625c8","policy_manifest_sha256":"1118e213f226ea00d61551d7a335cd5350c43370abdf43ae3f81888fb63e65b4","code_commit":"a707161b45cdea08e0491f221ad3e190bec06051"}
+# AF-4.5 §21: bind the append-only subsystem heads into the daily external
+# anchor. A local hash chain detects edits, reordering and mid-log deletion,
+# but NOT truncation -- a prefix of a valid chain is itself a valid chain, so
+# removing events from the END is invisible to the chain alone. Committing the
+# head (count + hash) to an externally anchored daily line makes truncation
+# after an anchored date externally detectable.
+#
+# PRECISE CLAIM, so this does not become security theatre: the anchor proves
+# WHEN a record existed and that it has not changed since. It proves nothing
+# about whether the research was good, the data correct, or the model
+# intelligent. Economic truth still comes from the research.
+{"date":"2026-12-01","published_utc":"2026-12-01T21:05:08Z","decisions_day_sha256":"ec381515fbca899dd05005828b0d22725023a57c1a675b91f1da3113a7157d4d","journal_day_sha256":"2e0479c81495e63fa2843e043da55862abba80fd0f4350754839ececdc5a75da","journal_full_sha256":"d0b069bb3fadfe123635f2685a1c6e5735703389dfcb81d7e7d2728e5329ae6b","meta_state_sha256":"6cea0d666cf52ab129e955c9b48794899bafe4fbd77f054203c1911355ac5c6f","news_day_sha256":"b163d1d08cd7da8da9e1b72c952485eaface4d870be4968c8dd242a4aafe71e8","learning_constitution_sha256":"dbe7ed6cb75506f40c55d86a864809869a349de3baa992897988ddf393ef7d78","gate_a_criteria_sha256":"33d72fd58c77f199e31cc2b4c5dd08d4511896db485902eecf36152c37a1e8c9","baselines_frozen_sha256":"4ecf8e98e94ac1b8f678263c89768327a0ec4f913ed120024416a0976d1e0d3b","registry_head":"117:d7f42edca12db09c92df4ed5951f6b7812fe5e40b5eba031cd899af09eff1141","experiment_ledger_head":"676:909346e0a74ed9a4ea18f8a0dd3ccff2330152017af6e6706c45173e5dc625c8","policy_manifest_sha256":"1118e213f226ea00d61551d7a335cd5350c43370abdf43ae3f81888fb63e65b4","code_commit":"13521143ec9106072e7d926aeb8efbc419c8170d"}
