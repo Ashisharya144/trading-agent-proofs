@@ -1,0 +1,1 @@
+date=2026-12-25 proofs_line_sha256=b08ae7f2f7df75fa58274c57437a1a32dfe1affc82bda24ec13d1d6bca8dc04b proofs_full_sha256=07dc7ca39f6819b42b20212fd0d462fed0de55e7fc0188590c50dd7d1df63351
